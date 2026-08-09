@@ -1,0 +1,170 @@
+/* ==========================================================================
+   systemshift — minimal, text-forward overrides on top of Minimal Mistakes
+   ========================================================================== */
+
+.ss-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3em 1.5em 6em;
+}
+
+.ss-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5em;
+  margin-bottom: 3em;
+
+  h1 {
+    font-size: 2.8125em;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.1;
+  }
+
+  p {
+    color: $muted-text-color;
+    font-size: 1.1875em;
+    line-height: 1.5;
+    margin: 0.5em 0 1em;
+  }
+}
+
+.ss-avatar {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ss-header-text {
+  min-width: 0;
+  max-width: 450px;
+}
+
+@media (max-width: 500px) {
+  .ss-header {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1em;
+  }
+
+  .ss-avatar {
+    width: 88px;
+    height: 88px;
+  }
+}
+
+.ss-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25em;
+  font-size: 1.1875em;
+  font-weight: 500;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+    }
+  }
+}
+
+.ss-post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3em;
+}
+
+.ss-post-item {
+  h2 {
+    font-size: 1.6875em;
+    font-weight: 600;
+    margin: 0 0 0.35em;
+    line-height: 1.25;
+
+    a {
+      color: $text-color;
+      text-decoration: none;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  p {
+    color: $muted-text-color;
+    font-size: 1.1875em;
+    margin: 0 0 0.6em;
+    line-height: 1.5;
+  }
+}
+
+.ss-meta {
+  color: $muted-text-color;
+  font-size: 0.9375em;
+
+  .ss-meta-divider {
+    margin: 0 0.6em;
+    opacity: 0.4;
+  }
+}
+
+.ss-back-link {
+  display: inline-block;
+  margin-bottom: 2em;
+  color: $muted-text-color;
+  text-decoration: none;
+  font-weight: 600;
+
+  &:hover {
+    color: $link-color;
+  }
+}
+
+.ss-post-header {
+  margin-bottom: 2em;
+
+  h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 0.4em;
+  }
+
+  .ss-subtitle {
+    color: $muted-text-color;
+    font-size: 1.15em;
+    line-height: 1.5;
+    margin: 0 0 0.75em;
+  }
+}
+
+.ss-pagination {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3em;
+  padding-top: 2em;
+  border-top: 1px solid $border-color;
+  font-weight: 600;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+    }
+  }
+}
+
+.page__footer {
+  display: none;
+}
