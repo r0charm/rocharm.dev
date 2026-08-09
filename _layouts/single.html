@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+<div class="ss-container">
+  <a class="ss-back-link" href="{{ '/' | relative_url }}">&larr; Blog</a>
+
+  <header class="ss-post-header">
+    <h1>{{ page.title }}</h1>
+    {% if page.excerpt and page.date %}
+      <p class="ss-subtitle">{{ page.excerpt | strip_html }}</p>
+    {% endif %}
+    {% if page.date %}
+      <div class="ss-meta">
+        {{ page.date | date: "%b %-d, %Y" }}
+        {% assign words = content | strip_html | number_of_words %}
+        {% assign read_mins = words | divided_by: 200 | at_least: 1 %}
+        <span class="ss-meta-divider">&middot;</span>{{ read_mins }} min read
+      </div>
+    {% endif %}
+  </header>
+
+  <div class="page__content">
+    {{ content }}
+  </div>
+</div>

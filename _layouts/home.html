@@ -1,0 +1,50 @@
+---
+layout: default
+---
+
+<div class="ss-container">
+  <header class="ss-header">
+    <div class="ss-header-text">
+      <h1>{{ site.author.name | default: site.title }}</h1>
+      {% if site.author.bio %}<p>{{ site.author.bio }}</p>{% endif %}
+      <nav class="ss-links">
+        {% for link in site.author.links %}
+          {% if link.url %}<a href="{{ link.url }}" rel="noopener noreferrer">{{ link.label }}</a>{% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+    {% if site.author.avatar %}
+      <img class="ss-avatar" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="150" height="150">
+    {% endif %}
+  </header>
+
+  {% assign posts = paginator.posts | default: site.posts %}
+
+  <ul class="ss-post-list">
+    {% for post in posts %}
+      <li class="ss-post-item">
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>{% endif %}
+        <div class="ss-meta">
+          {% if post.date %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}
+          {% assign words = post.content | strip_html | number_of_words %}
+          {% assign read_mins = words | divided_by: 200 | at_least: 1 %}
+          <span class="ss-meta-divider">&middot;</span>{{ read_mins }} min read
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+
+  {% if paginator.total_pages > 1 %}
+    <nav class="ss-pagination">
+      {% if paginator.next_page %}
+        <a href="{{ paginator.next_page_path | relative_url }}">&larr; Older</a>
+      {% else %}
+        <span></span>
+      {% endif %}
+      {% if paginator.previous_page %}
+        <a href="{{ paginator.previous_page_path | relative_url }}">Newer &rarr;</a>
+      {% endif %}
+    </nav>
+  {% endif %}
+</div>

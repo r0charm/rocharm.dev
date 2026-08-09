@@ -1,0 +1,135 @@
+# Site settings
+locale: "en-US"
+title: "Ricardo Rocha"
+title_separator: "-"
+subtitle: "Notes on the shift toward AI-driven system design"
+name: "Ricardo Rocha"
+description: >-
+  Notes on the shift in software engineering driven by AI — moving from
+  hands-on coding toward system design and orchestration, and grounded,
+  non-hype takes on working with AI tooling day to day.
+url: "https://rocharm.dev"
+baseurl: ""
+repository: "r0charm/rocharm.dev"
+
+# Theme
+remote_theme: "mmistakes/minimal-mistakes"
+minimal_mistakes_skin: "default"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+# Sass (theme's vendored scss uses old @import / division syntax; silence
+# the resulting Dart Sass deprecation noise until upstream migrates)
+sass:
+  quiet_deps: true
+  silence_deprecations: ["import", "global-builtin", "slash-div"]
+
+# Pagination (built-in Jekyll, replaces jekyll-paginate-v1 with the v1 plugin above)
+paginate: 5
+paginate_path: /page:num/
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+
+include:
+  - _pages
+
+# Author
+author:
+  name: "Ricardo Rocha"
+  avatar: "/assets/images/avatar.jpg"
+  bio: >-
+    Hi, I'm Ricardo. This is a placeholder intro - real copy coming soon.
+  location: "Matosinhos / Porto, Portugal"
+  links:
+    - label: "@rocharm"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com/rocharm"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/r0charm"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/rocharm"
+
+# Site footer social links (same as author.links by default)
+footer:
+  links:
+    - label: "@rocharm"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com/rocharm"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/r0charm"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/rocharm"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:r.miguel.rocha@gmail.com"
+
+# Reading Files
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+# Conversion
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Europe/Lisbon
+
+# Archives
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# Defaults
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: false
+      related: true
+      show_date: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md

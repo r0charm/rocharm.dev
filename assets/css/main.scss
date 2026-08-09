@@ -1,0 +1,41 @@
+---
+---
+
+@charset "utf-8";
+
+// systemshift theme overrides
+// These are declared before the theme's own variables are loaded (via the
+// two @imports below). Minimal Mistakes defines its variables with `!default`,
+// so any value already set here wins and the theme's own default is skipped.
+// See: https://mmistakes.github.io/minimal-mistakes/docs/stylesheets/
+
+$sans-serif: "Work Sans", -apple-system, system-ui, sans-serif !default;
+$global-font-family: $sans-serif !default;
+$header-font-family: $sans-serif !default;
+
+// Keep root font-size fixed at 16px; the theme default bumps it to 22px at
+// wide viewports, which threw off every em-based size below.
+$doc-font-size: 16px !default;
+$doc-font-size-medium: 16px !default;
+$doc-font-size-large: 16px !default;
+$doc-font-size-x-large: 16px !default;
+
+$background-color: #f9fafb !default;
+$text-color: #11181c !default;
+$muted-text-color: #687076 !default;
+$border-color: #e5e7eb !default;
+
+$link-color: #0081f1 !default;
+$link-color-hover: #339dff !default;
+$link-color-visited: #0081f1 !default;
+$masthead-link-color: $text-color !default;
+$masthead-link-color-hover: $link-color !default;
+
+$footer-background-color: $background-color !default;
+$code-background-color: #f1f3f5 !default;
+$code-background-color-dark: #f1f3f5 !default;
+$form-background-color: #ffffff !default;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+@import "custom"; // systemshift layout overrides
