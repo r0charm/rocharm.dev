@@ -64,6 +64,8 @@ But we need to be realistic. Agents produce code faster than me and most of the 
 
 This is the part that took me longer to accept. A single change can produce so many edits that reviewing everything line by line is not possible for a human. It is not hard. It is impossible.
 
+I still read some parts line by line: the risky logic and the decisions the agent made for me. What I can't do anymore is read all of it.
+
 So the question changes. It is not "did I read every line?" anymore. It is "what makes this output trustworthy without reading every line?"
 
 My answer, for now:
@@ -82,7 +84,5 @@ I'm still adapting. Most of what I use came from reading papers, the documentati
 For me, being senior is no longer about the code I produce. It's about judgment: knowing what should be built, giving the agent the right context, designing the structure that keeps its changes small and knowing when the output is wrong.
 
 I miss writing code. I don't miss it enough to go back.
-
-This is where I am today. Ask me again in six months.
 
 Next time: how I built the skills that make this work.
