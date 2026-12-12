@@ -64,7 +64,7 @@ But we need to be realistic. Agents produce code faster than me and most of the 
 
 This is the part that took me longer to accept. A single change can produce so many edits that reviewing everything line by line is not possible for a human. It is not hard. It is impossible.
 
-I still read some parts closely: the risky logic and the decisions the agent made for me. What I can't do anymore is read all of it.
+I still read some parts line by line: the risky logic and the decisions the agent made for me. What I can't do anymore is read all of it.
 
 So the question changes. It is not "did I read every line?" anymore. It is "what makes this output trustworthy without reading every line?"
 
