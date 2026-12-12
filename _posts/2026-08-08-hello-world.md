@@ -1,8 +1,17 @@
 ---
 title: "Hello, world"
-excerpt: "A test post to check the homepage list, single-post layout, and pagination render correctly."
+excerpt: "Only God knows why this post exists."
 ---
 
-This is a test post.
-
-It exists to check that the homepage list, the single-post layout, and pagination all render correctly before real content goes up.
+```js
+/*
+ * Dear reader,
+ *
+ * When I wrote this post, only God and I knew why it exists.
+ * Now only God knows.
+ *
+ * If you try to find a deeper meaning and fail,
+ * please increment the counter below.
+ */
+const yearsInTheField = 14;
+```
