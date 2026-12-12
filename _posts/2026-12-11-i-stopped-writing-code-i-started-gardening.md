@@ -9,7 +9,7 @@ Today I describe my job with a word I keep hearing: I'm a gardener. I don't plan
 
 ## Before
 
-For 14 years, writing code was my job and also the part I enjoyed most. I worked on backend, full-stack and platform, mostly in Java with IntelliJ. What I loved most was the focus: hours inside a problem, trying, failing, until it finally clicked and the code did what I had in my head.
+For 14 years, writing code was my job and also the part I enjoyed most. I worked on backend, full-stack and platform, mostly in Java with IntelliJ. What I loved was the focus: hours inside a problem, trying and failing until it clicked and the code did what I had in my head.
 
 I never thought this part of the job would be the first one to go.
 
@@ -19,7 +19,7 @@ It started small. The first thing I gave to AI was unit tests, the part of the j
 
 The jump from there to where I am today was huge and it didn't take long.
 
-The models got good and that is only half of the story. The other half is the codebase. In a messy, coupled codebase an agent misses hidden dependencies and breaks code it never read. In small modules with clear boundaries, it does the job well. Good architecture was always a good idea. Now it is also the thing that makes agents useful.
+The models got good and that is only half of the story. The other half is the codebase. In a messy, coupled codebase an agent misses hidden dependencies and breaks code it never read. In small modules with clear boundaries, it does the job well. Good architecture is no longer only good practice. It is what makes agents useful.
 
 Once I saw that, writing code by hand stopped making sense for most of my work.
 
@@ -58,7 +58,7 @@ I approve the plan and I verify the outcome. The agent does everything in betwee
 
 If you are a coder, you will miss it. I do.
 
-But we need to be realistic. Agents produce code faster than me and most of the time better. There is still sloppiness and I see it every week. But the models get better every few months and missing the old way doesn't change that.
+But we need to be realistic. Agents produce code faster than me and most of the time better. There is still sloppiness and I see it every week. Still, the models get better every few months and missing the old way doesn't change that.
 
 ## Trust without reading every line
 
